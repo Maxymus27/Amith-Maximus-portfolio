@@ -1,0 +1,47 @@
+.js .rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .7s, transform .7s;
+}
+
+.js .rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 800px) {
+  .sh, .g2, .g3, .ti {
+    grid-template-columns: 1fr;
+  }
+
+  .pj {
+    grid-template-columns: 1fr;
+  }
+
+  .date {
+    padding-top: 0;
+  }
+
+  #hud {
+    display: none;
+  }
+
+  nav a {
+    padding: 8px 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+
+  .js .rv {
+    opacity: 1;
+    transform: none;
+  }
+}

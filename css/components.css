@@ -1,0 +1,314 @@
+.st {
+  display: inline-block;
+  font: 500 .78rem 'DM Mono', monospace;
+  color: var(--cy);
+  border: 1px solid var(--ln);
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--pn);
+}
+
+h1 {
+  margin: 20px 0 14px;
+  font-size: clamp(3.2rem, 11vw, 8.5rem);
+  font-weight: 700;
+  letter-spacing: -.03em;
+}
+
+.nl {
+  display: block;
+  white-space: nowrap;
+}
+
+.nl i {
+  font-style: normal;
+  display: inline-block;
+  text-align: center;
+}
+
+.nl i.g {
+  color: var(--cy);
+  text-shadow: 0 0 18px var(--cy);
+}
+
+.role {
+  font-size: 1.25rem;
+  max-width: 34em;
+}
+
+.role b {
+  color: var(--or);
+}
+
+.hp {
+  color: var(--mu);
+  max-width: 36em;
+}
+
+.act {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border: 1px solid var(--ln);
+  border-radius: 999px;
+  text-decoration: none;
+  background: var(--pn);
+  transition: .2s;
+  font-weight: 500;
+}
+
+.btn:hover {
+  border-color: var(--cy);
+  transform: translateY(-2px);
+}
+
+.btn.p {
+  background: var(--or);
+  border-color: var(--or);
+  color: #160800;
+}
+
+.hint {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font: .75rem 'DM Mono', monospace;
+  color: var(--mu);
+}
+
+.kicker {
+  color: var(--cy);
+  font-size: .8rem;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: clamp(2.2rem, 5.2vw, 4rem);
+  letter-spacing: -.02em;
+}
+
+.note {
+  color: var(--mu);
+  margin: 0;
+}
+
+.pn, .card, .pj, .tc {
+  background: var(--pn);
+  border: 1px solid var(--ln);
+  border-radius: 20px;
+  padding: 24px;
+  backdrop-filter: blur(8px);
+}
+
+.card {
+  transition: .25s;
+}
+
+.card:hover {
+  border-color: var(--cy);
+  transform: translateY(-4px);
+}
+
+.card small, .tc small {
+  color: var(--cy);
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  margin: 10px 0 8px;
+}
+
+.card p {
+  margin: 0;
+  color: var(--mu);
+}
+
+.big {
+  font-size: 1.6rem;
+  line-height: 1.35;
+}
+
+.big em {
+  color: var(--or);
+  font-style: normal;
+}
+
+.fact {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--ln);
+}
+
+.fact small {
+  display: block;
+  color: var(--mu);
+}
+
+.pj {
+  display: grid;
+  grid-template-columns: 60px 1fr 50px;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.pn1 {
+  font: 500 1.6rem 'DM Mono', monospace;
+  color: var(--or);
+}
+
+.pj h3 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+
+.pj p {
+  margin: 0 0 12px;
+  color: var(--mu);
+}
+
+.tag {
+  display: inline-block;
+  font-size: .76rem;
+  padding: 5px 11px;
+  border: 1px solid var(--ln);
+  border-radius: 999px;
+  margin: 0 6px 6px 0;
+  text-decoration: none;
+  color: var(--tx);
+}
+
+a.tag:hover {
+  border-color: var(--cy);
+}
+
+.ar {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--ln);
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: .2s;
+}
+
+.ar:hover {
+  background: var(--cy);
+  color: #04121a;
+}
+
+.date {
+  color: var(--or);
+  font-size: .82rem;
+  padding-top: 24px;
+}
+
+.tc h3 {
+  margin: 8px 0 12px;
+  font-size: 1.5rem;
+}
+
+.tc ul {
+  margin: 0 0 12px;
+  padding-left: 20px;
+  color: var(--mu);
+}
+
+.ct {
+  text-align: left;
+}
+
+.ct h2 span {
+  color: var(--or);
+}
+
+.ct p {
+  color: var(--mu);
+  max-width: 36em;
+  font-size: 1.1rem;
+}
+
+.cl {
+  font: .85rem 'DM Mono', monospace;
+  color: var(--mu);
+  margin-top: 18px;
+}
+
+#hud {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 10;
+  font-size: .7rem;
+  color: var(--cy);
+  background: var(--pn);
+  border: 1px solid var(--ln);
+  border-radius: 12px;
+  padding: 10px 14px;
+  min-width: 190px;
+}
+
+#hud div {
+  height: 2px;
+  background: var(--ln);
+  margin: 8px 0 4px;
+}
+
+#hud i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--or);
+}
+
+#hud span {
+  color: var(--mu);
+}
+
+#boot {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--bg);
+  display: grid;
+  place-items: center;
+  transition: opacity .6s, visibility .6s;
+}
+
+#boot.done {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.bi {
+  width: min(360px, 80vw);
+  font: .78rem 'DM Mono', monospace;
+  color: var(--mu);
+}
+
+.bi b {
+  display: block;
+  color: var(--cy);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.bt {
+  height: 3px;
+  background: var(--ln);
+  margin: 14px 0 8px;
+}
+
+.bt i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--cy);
+}
